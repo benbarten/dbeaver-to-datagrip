@@ -1,0 +1,175 @@
+<?xml version="1.0" ?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="data-lake [rc]" uuid="27d64bf1-6d3a-4bb9-865b-8c05ed70f056">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.15.77:5432/data-lake</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="local" uuid="a9aa08e1-2e2d-4e77-a428-6baa42225c0a">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://localhost:5432/postgres</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="pagemanager [prod]" uuid="6c4cfc75-5151-41dc-ac78-28ec3bb31345">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.1.126:5432/pagemanager</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="data-lake [staging]" uuid="86276a40-3046-43a1-9c2c-6e09ca97e053">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.15.75:5432/data-lake</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="data-lake [prod]" uuid="df16dbcc-9b92-4832-9072-af3b20398f9b">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.13.38:5432/data-lake</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="pagemanager [rc]" uuid="315b0d5a-7296-41f9-acec-da06e0ded595">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.6.19:5432/pagemanager</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="windmill [rc]" uuid="6e44a7ee-b575-4be7-8f8c-d483ee5e7f33">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.7.135:5432/windmill</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="windmill [prod]" uuid="95adacb5-d8d5-4136-bd99-6935201fffa5">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.7.17:5432/windmill</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="data-lake - windmill [rc]" uuid="a06e7469-1445-4000-8baa-7b22ae8348c2">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.15.77:5432/windmill</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="data-lake - windmill [prod]" uuid="3482a550-368b-403a-bc80-85efcafaf0d7">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.13.38:5432/windmill</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="projectengine [rc]" uuid="976e9203-b7c8-43dd-b810-5897e35e9786">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.6.19:5432/projectengine</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="projectengine [prod]" uuid="9805f69c-a974-4f44-b958-6d0447904a37">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.1.168:5432/projectengine</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="projectevents [prod]" uuid="feae1dd3-e329-487e-84b1-18f2e46ea7c2">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.11.204:5432/projectevents</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="projectevents [rc]" uuid="a380a8ee-7000-492c-a4b0-2c93cd6d99ef">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.204.6.19:5432/projectevents</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="accessmanager [prod]" uuid="328e3774-e125-42f5-8e87-55a55ea963da">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.1.168:5432/accessmanager</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="usermanager [prod]" uuid="99e68f93-bbcf-4b9b-b6d8-51f1e4eedc8f">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://10.211.1.168:5432/usermanager</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+    <data-source source="LOCAL" name="accessmanager [stage]" uuid="ab678780-c760-4162-8027-4fda52f5ca43">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-url>jdbc:postgresql://localhost:5432/accessmanager</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+      <driver-properties>
+        <entry key="ApplicationName" value="DataGrip"/>
+        <entry key="defaultRowFetchSize" value="10000"/>
+      </driver-properties>
+    </data-source>
+  </component>
+</project>

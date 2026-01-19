@@ -1,0 +1,13 @@
+[project]
+name = "dbeaver-to-datagrip"
+version = "0.1.0"
+description = "Migrate PostgreSQL connections from DBeaver to DataGrip on macOS"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+dbeaver-to-datagrip = "dbeaver_to_datagrip:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
